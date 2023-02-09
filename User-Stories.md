@@ -75,8 +75,16 @@ I want to be able to login/logout,
 So my account has some security.
 
 
-# Admin User Stories
+# Admin User Story 1
 
+As an admin,
 
+I would like to block users that may have malicious intent. 
+
+# Admin User Story 2
+
+As an admin,
+
+I would like to be able to login and logout as an admin. 
 
 # Owner User Stories
