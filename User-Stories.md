@@ -1,4 +1,4 @@
-## User Story 1
+## Buyer User Stories
 
 As a buyer,
 
@@ -14,10 +14,28 @@ I want to be able to compare prices of items,
 So that I can decide on what item is better to purchase.
 
 
+As a buyer,
 
-## User Story 2
+I want to be able to navigate the store easily,
+
+So that I can go back and forth from pages.
+
+
+As a buyer,
+
+I want to be able to login and log out,
+
+So that I can return to 
+
+
+
+## Seller User Stories
 
 
 
 
-## User Story 3
+## Admin User Stories
+
+
+
+## Owner User Stories
