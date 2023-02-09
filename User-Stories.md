@@ -1,11 +1,14 @@
 # Buyer User Stories
 
+## Buyer Story 1
+
 As a buyer,
 
 I want to be able to look at the prices of items,
 
 So that I can decide on what I want to purchase.
 
+## Buyer Story 2
 
 As a buyer,
 
@@ -13,6 +16,7 @@ I want to be able to compare the prices of items,
 
 So that I can decide on what item is better to purchase.
 
+## Buyer Story 3
 
 As a buyer,
 
@@ -20,12 +24,29 @@ I want to be able to navigate the store quickly,
 
 So that I can go back and forth between pages.
 
+## Buyer Story 4
 
 As a buyer,
 
 I want to be able to log in and log out,
 
-So that I can return to 
+So that I can have security.
+
+## Buyer Story 5
+
+As a buyer,
+
+I want to be able to add products  to my cart,
+
+So that I can buy the items in my cart.
+
+## Buyer Story 6
+
+As a buyer,
+
+I want to be able to remove items from my cart,
+
+So that if I do not like the item I can not buy it.
 
 # Seller User Stories
 
