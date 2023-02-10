@@ -80,13 +80,35 @@ So my account has some security.
 
 As an admin,
 
-I would like to block users that may have malicious intent. 
+I would like to block users that may have malicious intent,
+
+So that users have restrictions to things they can and cannot do.
 
 ## Admin User Story 2
 
 As an admin,
 
-I would like to be able to login and logout as an admin. 
+I would like to be able to login and logout as an admin,
+
+So that I can have security to my account.
+
+## Admin User Story 3
+
+As an admin,
+
+I would like to be able to access a separate admin portal,
+
+So that I can see what certain users are doing.
+
+## Admin User Story 4
+
+As an admin,
+
+I would like to be able to control what sellers sell,
+
+So that I can stop the selling of bad items.
+
+
 
 # Owner User Stories
 
