@@ -89,3 +89,33 @@ As an admin,
 I would like to be able to login and logout as an admin. 
 
 # Owner User Stories
+
+## Owner User Story 1
+
+As an owner,
+
+I want to be able to choose who should become admin,
+
+So not everyone who creates an account could be an admin.
+
+## Owner User Story 2
+
+As an owner,
+
+I want to be able to authorize who should be able to sell,
+
+To prevent people from selling something weird.
+
+## Owner User Story 3
+
+As an owner,
+
+I want to be able to block and unblock users/admins,
+
+To prevent malicious actions from them.
+
+## Owner User Story 4
+
+I want to be able to login/logout,
+
+So no one could access my account.
