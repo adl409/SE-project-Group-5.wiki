@@ -3,3 +3,13 @@ Discussed what we were going to do for the SRS document as well as the user stor
 
 ## Meeting 2 02/06/2023 Time Met(70 minutes)
 Went further in-depth about what we wanted to use for our database and talked more about what languages we were going to use.  Overall, planned ahead for the project and worked more on the SRS documents and talked about what we did for each part of our task.
+
+## Meeting 3 02/08/2023 Time Met(30 minutes)
+
+Finalized the the SRS document and completed sprint 1.  Talked and made sure that every part of the sprint 1 was completed and that everything was documented like it was suppose to be.
+
+## Meeting 4 02/13/2023 Time Met(40 minutes)
+Talked about what we wanted to do for the diagram and discussed who all would work on what part of the diagrams.  Came to a compromise about how we wanted to format the diagram as well.
+
+## Meeting 5 02/20/2023 Time Met(90 minutes)
+Began working on the Class Diagram and Use Case Diagram and talked about everything that would be stored in each class to put into the Class Diagram and talked about what would be in the Use Case Diagram and seeing if we missed anything that may need to be included. 
