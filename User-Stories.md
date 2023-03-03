@@ -124,8 +124,6 @@ I would like to be able to control what sellers sell,
 
 So that I can stop the selling of bad items.
 
-
-
 # Owner User Stories
 
 ## Owner User Story 1
@@ -148,11 +146,19 @@ To prevent people from selling something weird.
 
 As an owner,
 
-I want to be able to block and unblock users/admins,
+I want to be able to block and unblock users/sellers/admins,
 
 To prevent malicious actions from them.
 
 ## Owner User Story 4
+
+As an owner,
+
+I would like to be able to control what sellers sell,
+
+So that I can prevent the selling of bad items.
+
+## Owner User Story 5
 
 I want to be able to login/logout,
 
