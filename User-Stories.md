@@ -1,52 +1,60 @@
-# Buyer User Stories
+# User User Stories
 
-## Buyer Story 1
+## User Story 1
 
-As a buyer,
+As a user,
 
 I want to be able to look at the prices of items,
 
 So that I can decide on what I want to purchase.
 
-## Buyer Story 2
+## User Story 2
 
-As a buyer,
+As a user,
 
 I want to be able to compare the prices of items,
 
 So that I can decide on what item is better to purchase.
 
-## Buyer Story 3
+## User Story 3
 
-As a buyer,
+As a user,
 
 I want to be able to navigate the store quickly,
 
 So that I can go back and forth between pages.
 
-## Buyer Story 4
+## User Story 4
 
-As a buyer,
+As a user,
 
 I want to be able to log in and log out,
 
 So that I can have security.
 
-## Buyer Story 5
+## User Story 5
 
-As a buyer,
+As a user,
 
-I want to be able to add products  to my cart,
+I want to be able to add products to my cart,
 
 So that I can buy the items in my cart.
 
-## Buyer Story 6
+## User Story 6
 
-As a buyer,
+As a user,
 
 I want to be able to remove items from my cart,
 
 So that if I do not like the item I can not buy it.
+
+## User Story 7
+
+As a user,
+
+I want to be able to create an account,
+
+So I could access the e-commerce store.
 
 # Seller User Stories
 
@@ -73,6 +81,14 @@ As a seller,
 I want to be able to login/logout,
 
 So my account has some security.
+
+## Seller User Story 4
+
+As a seller,
+
+I want to be able to remove my items from the market
+
+So I don't need to sell that item anymore
 
 # Admin User Stories
 
