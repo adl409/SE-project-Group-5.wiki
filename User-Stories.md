@@ -120,7 +120,7 @@ So that I can see what certain users are doing.
 
 As an admin,
 
-I would like to be able to control what sellers sell,
+I would like to be able to remove what sellers sell,
 
 So that I can stop the selling of bad items.
 
@@ -154,7 +154,7 @@ To prevent malicious actions from them.
 
 As an owner,
 
-I would like to be able to control what sellers sell,
+I would like to be able to remove what sellers sell,
 
 So that I can prevent the selling of bad items.
 
