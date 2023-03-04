@@ -96,7 +96,7 @@ So I don't need to sell that item anymore
 
 As an admin,
 
-I would like to block users that may have malicious intent,
+I would like to block/unblock users/sellers that may have malicious intent,
 
 So that users have restrictions to things they can and cannot do.
 
