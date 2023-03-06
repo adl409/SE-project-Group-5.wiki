@@ -1,4 +1,4 @@
-# User User Stories
+# Buyer User Stories
 
 ## Buyer User Story 1
 
