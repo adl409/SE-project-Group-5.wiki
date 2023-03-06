@@ -16,3 +16,6 @@ Began working on the Class Diagram and Use Case Diagram and talked about everyth
 
 ## Meeting 6 02/27/2023 Time Met(100 minutes)
 Continued to work on the diagrams and decided on things that we should add and remove specific parts of in each class and what should be done about what we need to do with sequence diagrams and deciding on if things should continue to be included in our diagrams.
+
+## Meeting 7 03/05/2023 Time Met(60 minutes)
+Worked on diagrams and made sure that everything was flowing at a similar rate.  Made sure team was up to date on the issues that were assigned and that everyone was  logging and commit their progress into the milestones and issues.
