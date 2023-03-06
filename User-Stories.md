@@ -1,6 +1,6 @@
 # User User Stories
 
-## User User Story 1
+## Buyer User Story 1
 
 As a user,
 
@@ -8,7 +8,7 @@ I want to be able to look at the prices of items,
 
 So that I can decide on what I want to purchase.
 
-## User User Story 2
+## Buyer User Story 2
 
 As a user,
 
@@ -16,7 +16,7 @@ I want to be able to compare the prices of items,
 
 So that I can decide on what item is better to purchase.
 
-## User User Story 3
+## Buyer User Story 3
 
 As a user,
 
@@ -24,7 +24,7 @@ I want to be able to navigate the store quickly,
 
 So that I can go back and forth between pages.
 
-## User User Story 4
+## Buyer User Story 4
 
 As a user,
 
@@ -32,7 +32,7 @@ I want to be able to log in and log out,
 
 So that I can have security.
 
-## User User Story 5
+## Buyer User Story 5
 
 As a user,
 
@@ -40,7 +40,7 @@ I want to be able to add products to my cart,
 
 So that I can buy the items in my cart.
 
-## User User Story 6
+## Buyer User Story 6
 
 As a user,
 
@@ -48,7 +48,7 @@ I want to be able to remove items from my cart,
 
 So that if I do not like the item I can not buy it.
 
-## User User Story 7
+## Buyer User Story 7
 
 As a user,
 
