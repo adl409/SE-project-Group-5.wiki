@@ -40,6 +40,9 @@ I want to be able to add products to my cart,
 
 So that I can buy the items in my cart.
 
+![image](https://user-images.githubusercontent.com/116464393/225051304-c7ea319b-bde3-4c6e-9208-3a8401e91288.png)
+
+
 ## Buyer User Story 6
 
 As a user,
