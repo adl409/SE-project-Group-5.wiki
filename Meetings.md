@@ -19,3 +19,6 @@ Continued to work on the diagrams and decided on things that we should add and r
 
 ## Meeting 7 03/05/2023 Time Met(60 minutes)
 Worked on diagrams and made sure that everything was flowing at a similar rate.  Made sure team was up to date on the issues that were assigned and that everyone was  logging and commit their progress into the milestones and issues.
+
+## Meeting 8 03/09/2023 Time Met(30 minutes)
+Finalized diagrams and made sure that we had everything that was needed for the sprint to be complete.  Talked about what all we thought was the hardest part of the sprint and decided on what we would need to do for sprint 3.
