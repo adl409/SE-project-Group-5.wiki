@@ -22,3 +22,6 @@ Worked on diagrams and made sure that everything was flowing at a similar rate. 
 
 ## Meeting 8 03/09/2023 Time Met(30 minutes)
 Finalized diagrams and made sure that we had everything that was needed for the sprint to be complete.  Talked about what all we thought was the hardest part of the sprint and decided on what we would need to do for sprint 3.
+
+## Meeting 9 03/15/2023 Time Met(20 minutes)
+Talked more about sprint three and what goals we could set for each part that we are doing. Assigning task early enough to understand and see what strengths and weaknesses are.  Also made sure that everything for sprint 2 was complete and looked right.
