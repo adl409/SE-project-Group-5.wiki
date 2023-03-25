@@ -25,3 +25,6 @@ Finalized diagrams and made sure that we had everything that was needed for the 
 
 ## Meeting 9 03/15/2023 Time Met(20 minutes)
 Talked more about sprint three and what goals we could set for each part that we are doing. Assigning task early enough to understand and see what strengths and weaknesses are.  Also made sure that everything for sprint 2 was complete and looked right.
+
+## Meeting 10 03/24/2023 Time Met(45 minutes)
+Organized files and talked about who wanted to code and test each requirement deciding on how we could separate the workload.  Assigned task once again after looking through the sprint 3 grading rubric and seeing everything that we may need to include. Created issues to assign each group member into to see the progress of each group members work.
