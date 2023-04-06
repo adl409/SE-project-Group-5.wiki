@@ -28,3 +28,12 @@ Talked more about sprint three and what goals we could set for each part that we
 
 ## Meeting 10 03/24/2023 Time Met(45 minutes)
 Organized files and talked about who wanted to code and test each requirement deciding on how we could separate the workload.  Assigned task once again after looking through the sprint 3 grading rubric and seeing everything that we may need to include. Created issues to assign each group member into to see the progress of each group members work.
+
+## Meeting 11 03/28/2023 Time Met(60 minutes)
+Began coding and working on requirements talked about how we would implement them and decided that splitting up and working and testing separate requirements all at once would be the best idea. Talked about how long each would take and if any errors that were going to occur how would we face them.
+
+## Meeting 12 04/01/2023 Time Met(20 minutes)
+Talked about everything that we began to code along with how everyone's coding process was going. Made sure that everyone was on track and that any issues that were to occur and if a group member was not able to solve it individually then we can cooperate and try to figure out as a group.
+
+## Meeting 13 04/06/2023 Time Met (40 minutes)
+Talked more about progress and how far everyone else was in their own coding. Started talking about unit testing and how we can implement everything and what we wanted for each test to produce a successful test result.  Began to finalize the database so that we had all the update information needed to obtain all the things needed to run all the functions.
