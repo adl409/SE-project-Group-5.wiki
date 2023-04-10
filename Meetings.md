@@ -37,3 +37,6 @@ Talked about everything that we began to code along with how everyone's coding p
 
 ## Meeting 13 04/06/2023 Time Met (40 minutes)
 Talked more about progress and how far everyone else was in their own coding. Started talking about unit testing and how we can implement everything and what we wanted for each test to produce a successful test result.  Began to finalize the database so that we had all the update information needed to obtain all the things needed to run all the functions.
+
+## Meeting 14 04/09/2023 Time Met (120 minutes)
+Talked about working on finalizing the front end part of the code and linking all of the functions into one file so that the website becomes usable.  Also finalize working on test cases and seeing how each test case was going.  Ran into the error of needing to make small changes into some functions and updating all the repositories.
