@@ -40,3 +40,6 @@ Talked more about progress and how far everyone else was in their own coding. St
 
 ## Meeting 14 04/09/2023 Time Met (120 minutes)
 Talked about working on finalizing the front end part of the code and linking all of the functions into one file so that the website becomes usable.  Also finalize working on test cases and seeing how each test case was going.  Ran into the error of needing to make small changes into some functions and updating all the repositories.
+
+## Meeting 15 04/10/2023 Time Met (95 minutes)
+Finalizing project and making sure that we have everything together and that we are not missing anything.  Testing all functions to make sure that they run properly. Talked about what we think we can still implement and if we have all the requirements followed correctly.
