@@ -8,6 +8,8 @@ I want to be able to look at the prices of items,
 
 So that I can decide on what I want to purchase.
 
+Acceptance testing: You can login to page with username and password and view product and product price.
+
 ## Buyer User Story 2
 
 As a user,
@@ -15,6 +17,8 @@ As a user,
 I want to be able to compare the prices of items,
 
 So that I can decide on what item is better to purchase.
+
+Acceptance testing
 
 ## Buyer User Story 3
 
