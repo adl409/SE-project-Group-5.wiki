@@ -43,3 +43,6 @@ Talked about working on finalizing the front end part of the code and linking al
 
 ## Meeting 15 04/10/2023 Time Met (95 minutes)
 Finalizing project and making sure that we have everything together and that we are not missing anything.  Testing all functions to make sure that they run properly. Talked about what we think we can still implement and if we have all the requirements followed correctly.
+
+## Meeting 16 04/13/2023 Time Me (60 minutes)
+With the extended time we had we decided to see if we could implement more functions and have a better accessible website.  Testing more things and making sure everything is still running properly.
