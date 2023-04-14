@@ -80,7 +80,8 @@ I want to be able to list an item,
 
 So I can sell my items to buyers.
 
-Acceptance testing: *****
+Acceptance testing:
+Once logged in as seller, the seller is able to add listing by clicking the add listing button and is able to add the books into listing, if the book already exist then it will prompt the user saying that the item already exist in their listing.
 
 ## Seller User Story 2
 
@@ -152,7 +153,9 @@ I would like to be able to remove what sellers sell,
 
 So that I can stop the selling of bad items.
 
-Acceptance testing:****
+Acceptance testing:
+Login as an admin once logged in there is a button that can be pressed to go the seller's listing and the admin is able to remove items.
+
 
 # Owner User Stories
 
@@ -194,7 +197,8 @@ I would like to be able to remove what sellers sell,
 
 So that I can prevent the selling of bad items.
 
-Acceptance testing:****
+Acceptance testing:
+Login as an owner once logged in there is a button that can be pressed to go the seller's listing and the owner is able to remove items.
 
 ## Owner User Story 5
 
