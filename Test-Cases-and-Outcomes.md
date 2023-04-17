@@ -1,4 +1,5 @@
 # This is our test cases
+# The code is located in the branches of each Group member
 
 ![Test cases for Buyer and seller](https://user-images.githubusercontent.com/116464393/232373952-2c43a906-9793-49c1-b7cb-cf83bfaa2713.png)
 
